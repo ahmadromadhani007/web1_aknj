@@ -1,0 +1,27 @@
+.menu {
+  display: flex;
+  gap: 20px;
+  padding: 16px;
+  background-color: #0b1f3a;
+}
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+.wadah {
+  display: flex;
+  gap: 16px;
+}
+.kolom {
+  flex: 1;
+  padding: 20px;
+  background-color: #c9a227;
+}
+.galeri {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.galeri img {
+  width: 100%;
+}
