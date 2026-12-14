@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+.daftar {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.kartu {
+  background-color: #c9a227;
+  padding: 25px;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .daftar {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1200px) {
+  .daftar {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
